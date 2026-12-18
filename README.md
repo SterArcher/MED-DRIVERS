@@ -1,5 +1,5 @@
 # MED-DRIVERS
-Analysis code for a PhD study on external and internal drivers of emergency department attendance at UMC Maribor. Daily time series of eTriage/HIS arrivals linked to weather, warnings, air quality, respiratory illness (ERVISS), Google Trends and SBI TOP, using quasi-Poisson DLNM and lagged cross-correlation in Python.
+Analysis code for a PhD study on external and internal drivers of emergency department attendance at UMC Maribor. Daily time series of eTriage/HIS arrivals linked to weather, warnings, air quality, respiratory illness (ERVISS), Google Trends, SBI TOP and the S&P 500, using quasi-Poisson DLNM and lagged cross-correlation in Python.
 
 ## Preregistration
 
@@ -15,7 +15,7 @@ MED-DRIVERS/
 │   ├── 01_data_aggregation.ipynb   builds the daily panel from all sources
 │   ├── 02_lag_variables.ipynb      adds lags, leads and moving averages to the panel
 │   ├── 03_1_cross_correlation.ipynb  prewhitened cross-correlation (complementary analysis)
-│   ├── 03_2_dlnm.ipynb             main analysis: quasi-Poisson DLNM of the four primary analyses, by stream and triage category
+│   ├── 03_2_dlnm.ipynb             main analysis: quasi-Poisson DLNM of the four primary analyses, by stream and triage category; module B (stock returns → chest pain)
 │   ├── 03_3_comparison.ipynb       compares the cross-correlation (3.1) and DLNM (3.2) results
 │   └── 04_article_outputs.ipynb    collects the figures and tables of the main article into outputs/article/
 ├── scripts/
@@ -133,4 +133,5 @@ Status: ⬜ not obtained · 🟨 partial · ✅ obtained
 | Weather warnings (text) | `arso_warnings/` | Exploratory for data quality (warnings are registered; the official MeteoAlarm archive above is used). Warning type, area, validity period from ARSO forecast texts; no levels, 41% of dates assumed; broad and strict versions. Extraction script not in the repository | 1995 – 2026-08 | 🟨 |
 | Hospital occupancy | `hospital capacity/` | Hourly occupancy by department (55 departments) | 2021-01-01 – 2024-10-31 | ✅ |
 | Pollen | `pollen/` | 13 taxa + total, Maribor | 2021 – 2023 | ✅ |
+| S&P 500 | `sp500/` | Close and daily log return, US trading days (close 22:00 Ljubljana time). Downloaded by the notebook from FRED (series `SP500`, S&P Dow Jones Indices); a global market index next to SBI TOP | 2016-12-19 – 2026-12-16 | ✅ |
 | Moon phase | `moon/` | Illumination and moon age (calculated, Meeus); full and new moon days from the US Naval Observatory API (cached). Negative-control exposure | 2021 – 2026 | ✅ |
