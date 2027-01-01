@@ -15,7 +15,7 @@ MED-DRIVERS/
 │   ├── 01_data_aggregation.ipynb   builds the daily panel from all sources
 │   ├── 02_lag_variables.ipynb      adds lags, leads and moving averages to the panel
 │   ├── 03_1_cross_correlation.ipynb  prewhitened cross-correlation (complementary analysis)
-│   ├── 03_2_dlnm.ipynb             main analysis: quasi-Poisson DLNM of the four primary analyses, by stream and triage category; module B (stock returns → chest pain)
+│   ├── 03_2_dlnm.ipynb             main analysis: quasi-Poisson DLNM of the four primary analyses, by stream and triage category; module B (stock returns → ED episodes; chest pain as the original outcome)
 │   ├── 03_3_comparison.ipynb       compares the cross-correlation (3.1) and DLNM (3.2) results
 │   └── 04_article_outputs.ipynb    collects the figures and tables of the main article into outputs/article/
 ├── scripts/
